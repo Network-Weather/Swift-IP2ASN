@@ -1,42 +1,42 @@
 {
   "builder" : {
     "name" : "Swift-IP2ASN/ip2asn",
-    "version" : "76747fba15c06f8fed2f3bd70b2d1652d94a9113"
+    "version" : "f42878907ad9d028d068be99fd7ec8ad732398b7"
   },
-  "generatedAt" : "2026-11-16T14:13:13Z",
+  "generatedAt" : "2026-12-28T15:01:23Z",
   "output" : {
     "artifact" : {
-      "byteCount" : 4842911,
-      "sha256" : "d163db083d897f6648690f4aa53a9630edd4ea12e51bc9067995ee50aa575e81"
+      "byteCount" : 4885967,
+      "sha256" : "ce4f97b66e62dd8a63e897fe90559aaa1caa398703c7ade01dcafa1c42a35eb3"
     },
-    "buildIdentifier" : "79477767dd6d34c0a37e376167e8355d92770fb4d5952b1c5075044ed7ad14ce",
+    "buildIdentifier" : "60f13ee42079081c1443172980601b4982d01f631ed3519df9d4c4907f6616ec",
     "fileName" : "ip2asn.ultra",
     "formatVersion" : 2,
-    "ipv4RangeCount" : 459655,
-    "ipv6RangeCount" : 119798,
-    "uniqueASNCount" : 86901
+    "ipv4RangeCount" : 462759,
+    "ipv6RangeCount" : 122134,
+    "uniqueASNCount" : 87274
   },
   "schemaVersion" : 1,
   "sources" : [
     {
       "builderInput" : {
-        "byteCount" : 38211071,
-        "sha256" : "67d5b00cf3e0c73d3bf32918b9daa212cbd5abd301d1e70a4f0d49f12add6328"
+        "byteCount" : 38405558,
+        "sha256" : "f243144d6e4ca82a332a9d1d3f212bac118f55f4509ed70ea3bb7842189bf802"
       },
       "downloadedArtifact" : {
-        "byteCount" : 8697031,
-        "sha256" : "b881d19d4918552e5dca17ec0ee327d4b3873d629799063b575efb002c6dcd90"
+        "byteCount" : 8771727,
+        "sha256" : "54dd2d2a11bdd9847d988b9b5bdcff0c938da2db57a6bcef88c47dbf3c6eeb5b"
       },
       "url" : "https://iptoasn.com/data/ip2asn-v4.tsv.gz"
     },
     {
       "builderInput" : {
-        "byteCount" : 16644775,
-        "sha256" : "1f8757538811bb3cc8dbf8d53b3f1ca7f61c587ccf470c31d54e89baebc45c12"
+        "byteCount" : 16955419,
+        "sha256" : "fd467b3c6aee5f6d29384c9426439f99bd0e98e05ce59a09e5ee35ebd8697a51"
       },
       "downloadedArtifact" : {
-        "byteCount" : 2258661,
-        "sha256" : "fcb95a83b58114873c87fdad6a92807c50818acc22df8b2c7a8bb00871907495"
+        "byteCount" : 2306844,
+        "sha256" : "b56314cd6bd088ab8312beff62f90a70a4de7b48cac62311b1a40e8503f22b22"
       },
       "url" : "https://iptoasn.com/data/ip2asn-v6.tsv.gz"
     }
